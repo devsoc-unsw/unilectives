@@ -1,4 +1,4 @@
-FROM node:20.4-alpine
+FROM node:20.20-alpine
 
 # Set the current working directory inside the container
 WORKDIR /app
